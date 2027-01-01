@@ -1,0 +1,5 @@
+Package {
+    name: "e_commerce_website_blood"
+    version: "0.1.0"
+    entry: "e_commerce_website_blood.main"
+}
